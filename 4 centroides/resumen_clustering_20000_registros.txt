@@ -1,0 +1,130 @@
+RESUMEN DEL ANÁLISIS K-MEANS CON COSENO DE SIMILARIDAD
+============================================================
+
+Método: K-means con normalización L2 (coseno de similaridad)
+
+Dataset original: dataset_final.csv
+Registros originales: 68,538
+Registros analizados: 20,000
+Porcentaje de muestra: 29.2%
+Número de clusters: 4
+Características utilizadas: 20
+
+DISTRIBUCIÓN DE CLUSTERS:
+------------------------------------------------------------
+Cluster 0: 8,457 registros (42.3%)
+Cluster 1: 4,022 registros (20.1%)
+Cluster 2: 4,420 registros (22.1%)
+Cluster 3: 3,101 registros (15.5%)
+
+
+============================================================
+INTERPRETACIÓN DE CLUSTERS
+============================================================
+
+============================================================
+CLUSTER 0: 8,457 registros (42.3%)
+============================================================
+
+Características Numéricas Distintivas (diferencia >5% vs promedio):
+------------------------------------------------------------
+  TiempoTrabajoLV                         :    43.08 ↑ (+99.1%)
+  TiempoTrabajoSD                         :     8.87 ↑ (+106.5%)
+  TiempoTrasladoLV                        :     4.94 ↑ (+103.9%)
+  TiempoTrasladoSD                        :     1.19 ↑ (+115.2%)
+  QuehaceresDomésticosLV                  :     7.32 ↓ (-46.9%)
+  QuehaceresDomésticosSD                  :     2.88 ↓ (-40.2%)
+
+Indicadores de Felicidad y Bienestar:
+------------------------------------------------------------
+  SentimientoFelicidadGeneral                  : Feliz (55.4%)
+  SentimientoTrabajo                           : Esta bien el tiempo que le dedico (61.9%)
+  SentimientoVidaFamiliar                      : Satisfecho(a) (63.3%)
+  SentimientoVidaSocial                        : Satisfecho(a) (63.6%)
+  SentimientoSituaciónEconómica                : Satisfecho(a) (43.0%)
+
+Características Demográficas:
+------------------------------------------------------------
+  Sexo: Hombre (68.9%)
+  Edad promedio: 38.1 años
+
+============================================================
+CLUSTER 1: 4,022 registros (20.1%)
+============================================================
+
+Características Numéricas Distintivas (diferencia >5% vs promedio):
+------------------------------------------------------------
+  Edad                                    :    18.04 ↓ (-53.6%)
+  TiempoTrabajoLV                         :     2.53 ↓ (-88.3%)
+  TiempoTrabajoSD                         :     0.67 ↓ (-84.5%)
+  TiempoTrasladoLV                        :     0.24 ↓ (-90.1%)
+  TiempoTrasladoSD                        :     0.06 ↓ (-88.3%)
+  QuehaceresDomésticosLV                  :     7.66 ↓ (-44.5%)
+  QuehaceresDomésticosSD                  :     2.48 ↓ (-48.4%)
+
+Indicadores de Felicidad y Bienestar:
+------------------------------------------------------------
+  SentimientoFelicidadGeneral                  : Feliz (48.8%)
+  SentimientoTrabajo                           : No aplica (no hizo la actividad) (77.9%)
+  SentimientoVidaFamiliar                      : Satisfecho(a) (59.9%)
+  SentimientoVidaSocial                        : Satisfecho(a) (62.5%)
+  SentimientoSituaciónEconómica                : Satisfecho(a) (56.1%)
+
+Características Demográficas:
+------------------------------------------------------------
+  Sexo: Mujer (52.2%)
+  Edad promedio: 18.0 años
+
+============================================================
+CLUSTER 2: 4,420 registros (22.1%)
+============================================================
+
+Características Numéricas Distintivas (diferencia >5% vs promedio):
+------------------------------------------------------------
+  Edad                                    :    41.28 ↑ (+6.2%)
+  TiempoTrabajoLV                         :    10.74 ↓ (-50.3%)
+  TiempoTrabajoSD                         :     1.49 ↓ (-65.4%)
+  TiempoTrasladoLV                        :     1.06 ↓ (-56.3%)
+  TiempoTrasladoSD                        :     0.13 ↓ (-75.8%)
+  QuehaceresDomésticosLV                  :    33.21 ↑ (+140.6%)
+  QuehaceresDomésticosSD                  :    11.74 ↑ (+143.9%)
+
+Indicadores de Felicidad y Bienestar:
+------------------------------------------------------------
+  SentimientoFelicidadGeneral                  : Feliz (51.3%)
+  SentimientoTrabajo                           : No aplica (no hizo la actividad) (55.2%)
+  SentimientoVidaFamiliar                      : Satisfecho(a) (61.1%)
+  SentimientoVidaSocial                        : Satisfecho(a) (58.7%)
+  SentimientoSituaciónEconómica                : Satisfecho(a) (39.8%)
+
+Características Demográficas:
+------------------------------------------------------------
+  Sexo: Mujer (94.9%)
+  Edad promedio: 41.3 años
+
+============================================================
+CLUSTER 3: 3,101 registros (15.5%)
+============================================================
+
+Características Numéricas Distintivas (diferencia >5% vs promedio):
+------------------------------------------------------------
+  Edad                                    :    64.46 ↑ (+65.8%)
+  TiempoTrabajoLV                         :     3.46 ↓ (-84.0%)
+  TiempoTrabajoSD                         :     0.53 ↓ (-87.7%)
+  TiempoTrasladoLV                        :     0.33 ↓ (-86.3%)
+  TiempoTrasladoSD                        :     0.05 ↓ (-91.7%)
+  QuehaceresDomésticosLV                  :    11.78 ↓ (-14.7%)
+  QuehaceresDomésticosSD                  :     3.24 ↓ (-32.7%)
+
+Indicadores de Felicidad y Bienestar:
+------------------------------------------------------------
+  SentimientoFelicidadGeneral                  : Feliz (55.7%)
+  SentimientoTrabajo                           : No aplica (no hizo la actividad) (77.6%)
+  SentimientoVidaFamiliar                      : Satisfecho(a) (68.0%)
+  SentimientoVidaSocial                        : Satisfecho(a) (62.4%)
+  SentimientoSituaciónEconómica                : Satisfecho(a) (43.7%)
+
+Características Demográficas:
+------------------------------------------------------------
+  Sexo: Mujer (58.5%)
+  Edad promedio: 64.5 años
